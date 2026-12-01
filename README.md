@@ -9,7 +9,8 @@
 [Portfolio](https://nayem-stat.github.io/portfolio/) ·
 [Google Scholar](https://scholar.google.com/citations?user=F09k_p4AAAAJ&hl=en&oi=ao) ·
 [ORCID](https://orcid.org/0000-0002-6431-0636) ·
-[LinkedIn](https://www.linkedin.com/in/hm-nayem-9039b2248/)
+[LinkedIn](https://www.linkedin.com/in/hm-nayem-9039b2248/) ·
+[FIU ASA Student Chapter](https://community.amstat.org/fiustatsclub/aboutus/boardmembers)
 
 </div>
 
@@ -52,7 +53,7 @@ I’m an **ASA Data Science Professional (DSP)** (2026–2031). Visit the [portf
 
 ## Presentations & projects
 
-I’ve presented at meetings including **JSM, TRB, SDSS, QPRC, and MCA**. My funded research includes transportation safety and human-factors projects, alongside work supported by FDOT and international research organizations.
+I serve as **President of the FIU ASA Student Chapter** ([board members](https://community.amstat.org/fiustatsclub/aboutus/boardmembers)) and have presented at meetings including **JSM, TRB, SDSS, QPRC, and MCA**. My funded research includes transportation safety and human-factors projects, alongside work supported by FDOT and international research organizations.
 
 See [all presentations](https://nayem-stat.github.io/portfolio/presentations/) · [research projects](https://nayem-stat.github.io/portfolio/projects/) · [full CV](https://github.com/Nayem-Stat/portfolio/blob/main/README.md).
 
